@@ -1,0 +1,69 @@
+/*
+ * Folio Theme System
+ * Pure neutral obsidian / charcoal dark palette with zero blue cast.
+ * Single fixed accent: #2F6BFF.
+ */
+
+:root {
+  --bg: #F3F3F4;
+  --canvas-bg: #EBEBED;
+  --surface: #FFFFFF;
+  --surface-subtle: #F7F7F8;
+  --surface-hover: #ECECEE;
+  --surface-elevated: #FFFFFF;
+
+  --border: #E4E4E7;
+  --border-strong: #CECED4;
+
+  --text: #141416;
+  --text-muted: #58585E;
+  --text-subtle: #8A8A92;
+
+  --accent: #f97316;
+  --accent-hover: #ea580c;
+  --accent-soft: rgba(249, 115, 22, 0.12);
+  --accent-ring: rgba(249, 115, 22, 0.35);
+
+  --danger: #D92D20;
+  --danger-soft: rgba(217, 45, 32, 0.10);
+
+  --canvas-page-shadow: 0 1px 3px rgba(0, 0, 0, 0.08), 0 4px 16px rgba(0, 0, 0, 0.06);
+  --shadow-page: 0 1px 3px rgba(0, 0, 0, 0.08), 0 4px 16px rgba(0, 0, 0, 0.06);
+  --shadow-popover: 0 4px 16px rgba(0, 0, 0, 0.09), 0 1px 3px rgba(0, 0, 0, 0.05);
+  --shadow-dialog: 0 12px 32px rgba(0, 0, 0, 0.14), 0 2px 6px rgba(0, 0, 0, 0.06);
+
+  --radius-control: 6px;
+  --radius-panel: 10px;
+}
+
+.dark {
+  --bg: #0f100f;
+  --canvas-bg: #0b0c0b;
+  --surface: #161816;
+  --surface-subtle: #1c1f1c;
+  --surface-hover: #242824;
+  --surface-elevated: #1b1e1b;
+
+  --border: #222622;
+  --border-strong: #2d322d;
+
+  --text: #edf1ed;
+  --text-muted: #9aa29a;
+  --text-subtle: #6c746c;
+
+  --accent: #f97316;
+  --accent-hover: #fb923c;
+  --accent-soft: rgba(249, 115, 22, 0.18);
+  --accent-ring: rgba(249, 115, 22, 0.45);
+
+  --danger: #F04438;
+  --danger-soft: rgba(240, 68, 56, 0.14);
+
+  --canvas-page-shadow: 0 2px 8px rgba(0, 0, 0, 0.55), 0 10px 28px rgba(0, 0, 0, 0.42);
+  --shadow-page: 0 2px 8px rgba(0, 0, 0, 0.55), 0 10px 28px rgba(0, 0, 0, 0.42);
+  --shadow-popover: 0 8px 24px rgba(0, 0, 0, 0.62), 0 2px 6px rgba(0, 0, 0, 0.42);
+  --shadow-dialog: 0 18px 48px rgba(0, 0, 0, 0.72), 0 4px 14px rgba(0, 0, 0, 0.48);
+
+  --radius-control: 6px;
+  --radius-panel: 10px;
+}

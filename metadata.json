@@ -1,0 +1,6 @@
+{
+  "name": "Folio",
+  "description": "Private, 100% browser-based PDF & Image Studio. Edit, annotate, redact, compress, convert, stitch, compare files, strip EXIF metadata, and generate QR codes with zero uploads.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
