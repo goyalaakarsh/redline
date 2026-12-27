@@ -85,9 +85,20 @@ export function SettingsDialog() {
                 </div>
               </div>
 
-              <div className="border-t border-[var(--border)] pt-4">
+              <div className="border-t border-[var(--border)] pt-4 space-y-2">
                 <p className="text-[12px] leading-relaxed text-[var(--text-muted)]">
-                  Folio runs completely client-side. Documents stay in local browser memory and are cleared when this tab closes.
+                  Redline runs completely offline. Documents stay in local memory and never leave your machine.
+                </p>
+                <p className="text-[11px] text-[var(--text-muted)]">
+                  Redline v1.0.0 · Built by{' '}
+                  <a
+                    href="https://aakarshgoyal.in"
+                    target="_blank"
+                    rel="noreferrer"
+                    className="text-[var(--text)] underline decoration-[var(--border)] underline-offset-2 hover:opacity-80"
+                  >
+                    Aakarsh Goyal
+                  </a>
                 </p>
               </div>
             </div>
