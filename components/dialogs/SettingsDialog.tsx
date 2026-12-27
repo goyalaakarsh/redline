@@ -2,6 +2,7 @@
 
 import { useSyncExternalStore } from 'react';
 import { useTheme } from 'next-themes';
+import { invoke } from '@tauri-apps/api/core';
 import { AnimatePresence, motion } from 'motion/react';
 import { Monitor, Moon, Sun, X } from 'lucide-react';
 import { useEditorStore } from '@/store/editorStore';
@@ -93,9 +94,11 @@ export function SettingsDialog() {
                   Redline v1.0.0 · Built by{' '}
                   <a
                     href="https://aakarshgoyal.in"
-                    target="_blank"
-                    rel="noreferrer"
-                    className="text-[var(--text)] underline decoration-[var(--border)] underline-offset-2 hover:opacity-80"
+                    onClick={(e) => {
+                      e.preventDefault();
+                      invoke('open_path', { path: 'https://aakarshgoyal.in' }).catch(() => {});
+                    }}
+                    className="cursor-pointer text-[var(--text)] underline decoration-[var(--border)] underline-offset-2 hover:opacity-80"
                   >
                     Aakarsh Goyal
                   </a>
